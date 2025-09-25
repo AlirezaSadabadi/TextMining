@@ -12,8 +12,10 @@ A tool for analyzing Persian texts by extracting and displaying the frequency of
 ## Usage
 
 1. Enter the desired Persian text into the input box.
-2. Click the **Analyze** button.
+2. Click the **Analyze**(red button) button.
 3. View the number of keywords extracted from the text.
+
+![Application Image](image.png)
 
 ## How It Works
 
